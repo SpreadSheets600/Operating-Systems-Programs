@@ -1,5 +1,7 @@
 # Process Creation Using fork() in CentOS 7
 
+**Experiments 3–5** · Lab date **21-08-2026** · Submission **28-08-2026**
+
 ## Program 1: Print "Hello World"
 
 To write a C program that prints `Hello World` on the terminal.
@@ -19,27 +21,59 @@ int main() {
 Hello World
 ```
 
-## Program 2: Print "Hello World" with fork()
+## Program 2 — Print Hello World eight times using fork()
 
-To write a C program that prints `Hello World` using `fork()` so that both the parent and the child process print the line.
+Each process calls `fork()` in three rounds. The process count doubles each round, so eight processes print one line each. Each parent waits for its own children before exiting.
+
+Source file [`HelloWorldFork.c`](HelloWorldFork.c).
 
 ```c
+#include <errno.h>
 #include <stdio.h>
+#include <sys/wait.h>
 #include <unistd.h>
 
-int main() {
-    fork();
-    printf("Hello World\n");
-    return 0;
+int main(void)
+{
+    int failed = 0;
+
+    for (int round = 0; round < 3; round++) {
+        if (fork() == -1) {
+            perror("fork");
+            failed = 1;
+            break;
+        }
+    }
+
+    if (!failed)
+        puts("Hello World");
+
+    // Every process reaps the children it created.
+    for (;;) {
+        int status;
+        if (wait(&status) > 0) {
+            if (!WIFEXITED(status) || WEXITSTATUS(status) != 0)
+                failed = 1;
+        } else if (errno == ECHILD) {
+            return failed;
+        } else if (errno != EINTR) {
+            perror("wait");
+            return 1;
+        }
+    }
 }
 ```
 
-### Output
+### Run
 
-```text
-Hello World
-Hello World
+```sh
+gcc -Wall -Wextra HelloWorldFork.c -o hello-fork
+./hello-fork
 ```
+
+### Result
+
+The program prints `Hello World` on eight lines.
 
 ## Program 3: Display PID and PPID of Parent and Child
 
