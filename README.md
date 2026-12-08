@@ -4,24 +4,22 @@ A maintained, Markdown-first record of Operating Systems laboratory work, comman
 
 ## Session Index
 
-The experiment and submission dates come from the photographed lab index. The archive links use this repository’s batch dates for existing sessions and the photographed experiment dates for new sessions.
-
-| Experiment | Lab date | Submission date | Topic | Archive session |
-| --- | --- | --- | --- | --- |
-| 1 | 07-08-2026 | 14-08-2026 | Introduction and installation of Linux | [03-08-2026](03-08-2026/) |
-| 2 | 14-08-2026 | 21-08-2026 | File handling and permissions | [10-08-2026](10-08-2026/) |
-| 3 | 21-08-2026 | 28-08-2026 | Print Hello World | [17-08-2026](17-08-2026/) |
-| 4 | 21-08-2026 | 28-08-2026 | Print Hello World eight times using `fork()` | [17-08-2026](17-08-2026/) |
-| 5 | 21-08-2026 | 28-08-2026 | Process creation using `fork()` | [17-08-2026](17-08-2026/) |
-| 6 | 28-08-2026 | 11-09-2026 | First Fit, Best Fit, and Worst Fit | [24-08-2026](24-08-2026/) |
-| 7 | 11-09-2026 | 25-09-2026 | Users, groups, and file permissions | [11-09-2026](11-09-2026/) |
-| 8 | 25-09-2026 | 09-10-2026 | Shell scripting with a menu-driven calculator | [28-09-2026](28-09-2026/) |
-| 9 | 09-10-2026 | 23-11-2026 | Thread creation and race condition | [09-10-2026](09-10-2026/) |
-| 10 | 09-10-2026 | 23-11-2026 | Display a calendar, check a leap year, and look up a user | [09-10-2026](09-10-2026/) |
-| 11 | 23-11-2026 | 30-11-2026 | Menu to check and create files and directories | [23-11-2026](23-11-2026/) |
-| 12 | 07-12-2026 | 07-12-2026 | Read and write through a pipe | [07-12-2026](07-12-2026/) |
-| 13 | 07-12-2026 | 07-12-2026 | Check for root and display disk usage | [07-12-2026](07-12-2026/) |
-| 14 | 07-12-2026 | 07-12-2026 | Back up long-listing output with system date and time | [07-12-2026](07-12-2026/) |
+| Date | Topic | Source |
+| --- | --- | --- |
+| 07-08-2026 | Introduction and installation of Linux | [03-08-2026](03-08-2026/) |
+| 14-08-2026 | File handling and permissions | [10-08-2026](10-08-2026/) |
+| 21-08-2026 | Print Hello World | [17-08-2026](17-08-2026/) |
+| 21-08-2026 | Print Hello World eight times using `fork()` | [17-08-2026](17-08-2026/) |
+| 21-08-2026 | Process creation using `fork()` | [17-08-2026](17-08-2026/) |
+| 28-08-2026 | First Fit, Best Fit, and Worst Fit | [24-08-2026](24-08-2026/) |
+| 11-09-2026 | Users, groups, and file permissions | [11-09-2026](11-09-2026/) |
+| 25-09-2026 | Shell scripting with a menu-driven calculator | [28-09-2026](28-09-2026/) |
+| 09-10-2026 | Thread creation and race condition | [09-10-2026](09-10-2026/) |
+| 09-10-2026 | Display a calendar, check a leap year, and look up a user | [09-10-2026](09-10-2026/) |
+| 23-11-2026 | Menu to check and create files and directories | [23-11-2026](23-11-2026/) |
+| 07-12-2026 | Read and write through a pipe | [07-12-2026](07-12-2026/) |
+| 07-12-2026 | Check for root and display disk usage | [07-12-2026](07-12-2026/) |
+| 07-12-2026 | Back up long-listing output with system date and time | [07-12-2026](07-12-2026/) |
 
 Additional material includes [zombie and orphan processes](14-09-2026/) and [classroom assignments](Classroom/).
 
