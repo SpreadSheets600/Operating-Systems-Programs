@@ -1,5 +1,7 @@
 # Basic Linux Commands and File Management in CentOS 7
 
+**Experiment 2** · Lab date **14-08-2026** · Submission **21-08-2026**
+
 ## Aim
 
 To study basic Linux commands for identifying users, creating and editing files, switching users, checking paths, file ownership, permissions, and searching text using `grep`.
@@ -132,7 +134,7 @@ Full permission for a directory is `777`:
 User | Group | Others
 ```
 
-Each category has read, write, and execute permission. For a file, full permission is `666`.
+Each category has read, write, and execute permission. Mode `666` grants read and write access to all three categories. Mode `777` also grants execute access.
 
 ## Check Directory Details
 

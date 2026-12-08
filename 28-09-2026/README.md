@@ -1,5 +1,7 @@
 # Shell Script
 
+**Experiment 8** · Lab date **25-09-2026** · Submission **09-10-2026**
+
 ## Program 1: Write a Shell Script to implement a menu-driven calculator.
 
 ```sh

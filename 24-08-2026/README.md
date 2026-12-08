@@ -1,5 +1,7 @@
 # Contiguous Memory Allocation Algorithms (First Fit, Best Fit, Worst Fit)
 
+**Experiment 6** · Lab date **28-08-2026** · Submission **11-09-2026**
+
 ## Program 1: First Fit Memory Allocation
 
 To write a C program that implements the First Fit memory allocation strategy. Each process is allocated to the **first** memory block that is large enough to hold it.

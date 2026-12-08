@@ -1,5 +1,7 @@
 # Installation Of CentOS 7 In VirtualBox
 
+**Experiment 1** · Lab date **07-08-2026** · Submission **14-08-2026**
+
 ## Aim
 
 To install and configure CentOS 7 Linux on a virtual machine using Oracle VM VirtualBox.
